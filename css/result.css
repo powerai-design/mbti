@@ -1,0 +1,346 @@
+/* ========================================
+   结果页面样式
+   ======================================== */
+
+/* --- 结果容器 --- */
+.result-container {
+    min-height: calc(100vh - 200px);
+    padding: var(--spacing-2xl) 0;
+}
+
+/* --- 加载状态 --- */
+.result-loading {
+    text-align: center;
+    padding: var(--spacing-3xl) 0;
+}
+
+.result-loading .loading-spinner {
+    width: 60px;
+    height: 60px;
+    border: 4px solid var(--color-border);
+    border-top-color: var(--color-primary);
+    border-radius: 50%;
+    margin: 0 auto var(--spacing-xl);
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* --- 结果内容 --- */
+.result-content {
+    animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* --- 结果头部 --- */
+.result-header {
+    text-align: center;
+    padding: var(--spacing-3xl) 0;
+    background: linear-gradient(135deg, #f0f9ff 0%, #f5f3ff 100%);
+    border-radius: var(--spacing-lg);
+    margin-bottom: var(--spacing-2xl);
+}
+
+.result-type-code {
+    font-size: var(--font-size-4xl);
+    font-weight: 800;
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-sm);
+}
+
+.result-type-name {
+    font-size: var(--font-size-3xl);
+    font-weight: 700;
+    margin-bottom: var(--spacing-xs);
+}
+
+.result-type-english {
+    font-size: var(--font-size-lg);
+    color: var(--color-text-light);
+    margin-bottom: var(--spacing-md);
+}
+
+.result-group-badge {
+    display: inline-block;
+    padding: var(--spacing-sm) var(--spacing-md);
+    background: var(--color-primary);
+    color: var(--color-white);
+    border-radius: var(--spacing-md);
+    font-size: var(--font-size-sm);
+}
+
+/* --- 结果区块 --- */
+.result-section {
+    background: var(--color-white);
+    padding: var(--spacing-2xl);
+    border-radius: var(--spacing-lg);
+    margin-bottom: var(--spacing-xl);
+    box-shadow: var(--shadow-sm);
+}
+
+.result-section .section-title {
+    font-size: var(--font-size-2xl);
+    font-weight: 700;
+    margin-bottom: var(--spacing-lg);
+    color: var(--color-primary);
+}
+
+/* --- 类型描述 --- */
+.result-description {
+    font-size: var(--font-size-lg);
+    line-height: 1.8;
+    color: var(--color-text-light);
+}
+
+.result-text {
+    font-size: var(--font-size-base);
+    line-height: 1.6;
+    color: var(--color-text-light);
+}
+
+/* --- 维度分析 --- */
+.dimensions-analysis {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-lg);
+}
+
+.dimension-bar {
+    margin-bottom: var(--spacing-md);
+}
+
+.dimension-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: var(--spacing-xs);
+}
+
+.dimension-label {
+    font-weight: 600;
+}
+
+.dimension-percentage {
+    color: var(--color-text-light);
+    font-size: var(--font-size-sm);
+}
+
+.bar-container {
+    height: 24px;
+    background: var(--color-border);
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+}
+
+.bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--color-primary), var(--color-secondary));
+    transition: width 1s ease;
+    border-radius: 12px;
+}
+
+.bar-label-left,
+.bar-label-right {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    padding: 0 var(--spacing-sm);
+}
+
+.bar-label-left {
+    left: var(--spacing-sm);
+    color: var(--color-white);
+    text-shadow: 0 0 2px rgba(0,0,0,0.3);
+}
+
+.bar-label-right {
+    right: var(--spacing-sm);
+    color: var(--color-text);
+}
+
+/* --- 优势与弱点 --- */
+.traits-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-lg);
+}
+
+.trait-card {
+    padding: var(--spacing-xl);
+    border-radius: var(--spacing-md);
+}
+
+.trait-card.strengths {
+    background: linear-gradient(135deg, rgba(34, 197, 94, 0.1) 0%, rgba(34, 197, 94, 0.05) 100%);
+}
+
+.trait-card.weaknesses {
+    background: linear-gradient(135deg, rgba(239, 68, 68, 0.1) 0%, rgba(239, 68, 68, 0.05) 100%);
+}
+
+.trait-card h3 {
+    font-size: var(--font-size-xl);
+    margin-bottom: var(--spacing-md);
+}
+
+.trait-card.strengths h3 {
+    color: #22c55e;
+}
+
+.trait-card.weaknesses h3 {
+    color: #ef4444;
+}
+
+.trait-card ul {
+    list-style: none;
+}
+
+.trait-card li {
+    padding: var(--spacing-xs) 0;
+    padding-left: var(--spacing-lg);
+    position: relative;
+}
+
+.trait-card.strengths li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #22c55e;
+    font-weight: bold;
+}
+
+.trait-card.weaknesses li::before {
+    content: "○";
+    position: absolute;
+    left: 0;
+    color: #ef4444;
+    font-weight: bold;
+}
+
+/* --- 职业列表 --- */
+.careers-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-sm);
+}
+
+.career-tag {
+    padding: var(--spacing-sm) var(--spacing-md);
+    background: var(--color-bg-alt);
+    border-radius: var(--spacing-md);
+    font-size: var(--font-size-sm);
+    border: 1px solid var(--color-border);
+}
+
+/* --- 知名人物 --- */
+.famous-people {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-sm);
+}
+
+.famous-person {
+    padding: var(--spacing-sm) var(--spacing-md);
+    background: var(--color-bg-alt);
+    border-radius: var(--spacing-md);
+    font-size: var(--font-size-sm);
+}
+
+/* --- 操作按钮 --- */
+.result-actions {
+    display: flex;
+    justify-content: center;
+    gap: var(--spacing-lg);
+    margin-top: var(--spacing-2xl);
+}
+
+/* --- 分享弹窗 --- */
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background: var(--color-white);
+    border-radius: var(--spacing-lg);
+    max-width: 500px;
+    width: 90%;
+    box-shadow: var(--shadow-lg);
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--spacing-lg);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.modal-close {
+    background: none;
+    border: none;
+    font-size: var(--font-size-2xl);
+    cursor: pointer;
+    color: var(--color-text-light);
+}
+
+.modal-body {
+    padding: var(--spacing-lg);
+}
+
+.share-link {
+    display: flex;
+    gap: var(--spacing-sm);
+    margin-top: var(--spacing-md);
+}
+
+.share-link input {
+    flex: 1;
+    padding: var(--spacing-sm) var(--spacing-md);
+    border: 1px solid var(--color-border);
+    border-radius: var(--spacing-sm);
+    font-size: var(--font-size-sm);
+}
+
+/* --- 响应式设计 --- */
+@media (max-width: 768px) {
+    .result-type-code {
+        font-size: var(--font-size-3xl);
+    }
+
+    .result-type-name {
+        font-size: var(--font-size-2xl);
+    }
+
+    .dimensions-analysis {
+        grid-template-columns: 1fr;
+    }
+
+    .traits-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .result-actions {
+        flex-direction: column;
+    }
+
+    .result-actions .btn {
+        width: 100%;
+    }
+}

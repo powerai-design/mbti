@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>16种人格类型 - MBTI 人格测试</title>
+    <meta name="description" content="了解MBTI的16种人格类型，包括分析师、外交家、守护者和探险家四大群体。">
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/types.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-logo">
+                <div class="logo-dots">
+                    <span class="dot blue"></span>
+                    <span class="dot purple"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                </div>
+                <span class="logo-text">MBTI</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html">首页</a></li>
+                <li><a href="test.html">人格测试</a></li>
+                <li><a href="careers.html">职业规划</a></li>
+                <li><a href="about.html">关于</a></li>
+            </ul>
+            <button class="nav-toggle">☰</button>
+        </div>
+    </nav>
+
+    <!-- 页面标题 -->
+    <section class="page-header">
+        <div class="container">
+            <h1>16 种人格类型</h1>
+            <p class="page-subtitle">每个人都有独特的性格组合，了解不同类型有助于更好地理解自己和他人</p>
+        </div>
+    </section>
+
+    <!-- 类型筛选 -->
+    <section class="types-filter">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-group="all">全部</button>
+                <button class="filter-btn" data-group="analysts">🔵 分析师</button>
+                <button class="filter-btn" data-group="diplomats">🟣 外交家</button>
+                <button class="filter-btn" data-group="sentinels">🟡 守护者</button>
+                <button class="filter-btn" data-group="explorers">🟢 探险家</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 类型网格 -->
+    <section class="types-grid-section">
+        <div class="container">
+            <div class="types-grid" id="types-grid">
+                <!-- 分析师 -->
+                <a href="types/intj.html" class="type-card analysts" data-group="analysts">
+                    <div class="type-avatar">
+                        <svg viewBox="0 0 100 100">
+                            <circle cx="50" cy="35" r="20" fill="#3b82f6"/>
+                            <path d="M50 60 L30 90 L70 90 Z" fill="#3b82f6"/>
+                        </svg>
+                    </div>
+                    <div class="type-info">
+                        <div class="type-code">INTJ</div>
+                        <div class="type-name">建筑师</div>
+                        <div class="type-desc">富有想象力和战略性的思考者</div>
+                    </div>
+                </a>
+
+                <a href="types/intp.html" class="type-card analysts" data-group="analysts">
+                    <div class="type-avatar">
+                        <svg viewBox="0 0 100 100">
+                            <circle cx="50" cy="35" r="20" fill="#3b82f6"/>
+                            <path d="M50 60 L30 90 L70 90 Z" fill="#3b82f6"/>
+                        </svg>
+                    </div>
+                    <div class="type-info">
+                        <div class="type-code">INTP</div>
+                        <div class="type-name">逻辑学家</div>
+                        <div class="type-desc">具有创新精神的发明家</div>
+                    </div>
+                </a>
+
+                <a href="types/entj.html" class="type-card analysts" data-group="analysts">
+                    <div class="type-avatar">
+                        <svg viewBox="0 0 100 100">
+                            <circle cx="50" cy="35" r="20" fill="#3b82f6"/>
+                            <path d="M50 60 L30 90 L70 90 Z" fill="#3b82f6"/>
+                        </svg>
+                    </div>
+                    <div class="type-info">
+                        <div class="type-code">ENTJ</div>
+                        <div class="type-name">指挥官</div>
+                        <div class="type-desc">大胆、意志坚定的领导者</div>
+                    </div>
+                </a>
+
+                <a href="types/entp.html" class="type-card analysts" data-group="analysts">
+                    <div class="type-avatar">
+                        <svg viewBox="0 0 100 100">
+                            <circle cx="50" cy="35" r="20" fill="#3b82f6"/>
+                            <path d="M50 60 L30 90 L70 90 Z" fill="#3b82f6"/>
+                        </svg>
+                    </div>
+                    <div class="type-info">
+                        <div class="type-code">ENTP</div>
+                        <div class="type-name">辩论家</div>
+                        <div class="type-desc">聪明好奇的思考者</div>
+                    </div>
+                </a>
+
+                <!-- 外交家 -->
+                <a href="types/infj.html" class="type-card diplomats" data-group="diplomats">
+                    <div class="type-avatar">
+                        <svg viewBox="0 0 100 100">
+                            <circle cx="50" cy="35" r="20" fill="#8b5cf6"/>
+                            <path d="M50 60 L30 90 L70 90 Z" fill="#8b5cf6"/>
+                        </svg>
+                    </div>
+                    <div class="type-info">
+                        <div class="type-code">INFJ</div>
+                        <div class="type-name">提倡者</div>
+                        <div class="type-desc">安静而神秘的理想主义者</div>
+                    </div>
+                </a>
+
+                <a href="types/infp.html" class="type-card diplomats" data-group="diplomats">
+                    <div class="type-avatar">
+                        <svg viewBox="0 0 100 100">
+                            <circle cx="50" cy="35" r="20" fill="#8b5cf6"/>
+                            <path d="M50 60 L30 90 L70 90 Z" fill="#8b5cf6"/>
+                        </svg>
+                    </div>
+                    <div class="type-info">
+                        <div class="type-code">INFP</div>
+                        <div class="type-name">调停者</div>
+                        <div class="type-desc">诗意、善良的利他主义者</div>
+                    </div>
+                </a>
+
+                <a href="types/enfj.html" class="type-card diplomats" data-group="diplomats">
+                    <div class="type-avatar">
+                        <svg viewBox="0 0 100 100">
+                            <circle cx="50" cy="35" r="20" fill="#8b5cf6"/>
+                            <path d="M50 60 L30 90 L70 90 Z" fill="#8b5cf6"/>
+                        </svg>
+                    </div>
+                    <div class="type-info">
+                        <div class="type-code">ENFJ</div>
+                        <div class="type-name">主人公</div>
+                        <div class="type-desc">有魅力的鼓舞人心的领导者</div>
+                    </div>
+                </a>
+
+                <a href="types/enfp.html" class="type-card diplomats" data-group="diplomats">
+                    <div class="type-avatar">
+                        <svg viewBox="0 0 100 100">
+                            <circle cx="50" cy="35" r="20" fill="#8b5cf6"/>
+                            <path d="M50 60 L30 90 L70 90 Z" fill="#8b5cf6"/>
+                        </svg>
+                    </div>
+                    <div class="type-info">
+                        <div class="type-code">ENFP</div>
+                        <div class="type-name">竞选者</div>
+                        <div class="type-desc">热情、有创造力的自由精神</div>
+                    </div>
+                </a>
+
+                <!-- 守护者 -->
+                <a href="types/istj.html" class="type-card sentinels" data-group="sentinels">
+                    <div class="type-avatar">
+                        <svg viewBox="0 0 100 100">
+                            <circle cx="50" cy="35" r="20" fill="#eab308"/>
+                            <path d="M50 60 L30 90 L70 90 Z" fill="#eab308"/>
+                        </svg>
+                    </div>
+                    <div class="type-info">
+                        <div class="type-code">ISTJ</div>
+                        <div class="type-name">物流师</div>
+                        <div class="type-desc">务实可靠的事实主义者</div>
+                    </div>
+                </a>
+
+                <a href="types/isfj.html" class="type-card sentinels" data-group="sentinels">
+                    <div class="type-avatar">
+                        <svg viewBox="0 0 100 100">
+                            <circle cx="50" cy="35" r="20" fill="#eab308"/>
+                            <path d="M50 60 L30 90 L70 90 Z" fill="#eab308"/>
+                        </svg>
+                    </div>
+                    <div class="type-info">
+                        <div class="type-code">ISFJ</div>
+                        <div class="type-name">守卫者</div>
+                        <div class="type-desc">非常专注热情的保护者</div>
+                    </div>
+                </a>
+
+                <a href="types/estj.html" class="type-card sentinels" data-group="sentinels">
+                    <div class="type-avatar">
+                        <svg viewBox="0 0 100 100">
+                            <circle cx="50" cy="35" r="20" fill="#eab308"/>
+                            <path d="M50 60 L30 90 L70 90 Z" fill="#eab308"/>
+                        </svg>
+                    </div>
+                    <div class="type-info">
+                        <div class="type-code">ESTJ</div>
+                        <div class="type-name">总经理</div>
+                        <div class="type-desc">出色的管理者</div>
+                    </div>
+                </a>
+
+                <a href="types/esfj.html" class="type-card sentinels" data-group="sentinels">
+                    <div class="type-avatar">
+                        <svg viewBox="0 0 100 100">
+                            <circle cx="50" cy="35" r="20" fill="#eab308"/>
+                            <path d="M50 60 L30 90 L70 90 Z" fill="#eab308"/>
+                        </svg>
+                    </div>
+                    <div class="type-info">
+                        <div class="type-code">ESFJ</div>
+                        <div class="type-name">执政官</div>
+                        <div class="type-desc">极其关心他人的社交达人</div>
+                    </div>
+                </a>
+
+                <!-- 探险家 -->
+                <a href="types/istp.html" class="type-card explorers" data-group="explorers">
+                    <div class="type-avatar">
+                        <svg viewBox="0 0 100 100">
+                            <circle cx="50" cy="35" r="20" fill="#22c55e"/>
+                            <path d="M50 60 L30 90 L70 90 Z" fill="#22c55e"/>
+                        </svg>
+                    </div>
+                    <div class="type-info">
+                        <div class="type-code">ISTP</div>
+                        <div class="type-name">鉴赏家</div>
+                        <div class="type-desc">大胆实用的实验家</div>
+                    </div>
+                </a>
+
+                <a href="types/isfp.html" class="type-card explorers" data-group="explorers">
+                    <div class="type-avatar">
+                        <svg viewBox="0 0 100 100">
+                            <circle cx="50" cy="35" r="20" fill="#22c55e"/>
+                            <path d="M50 60 L30 90 L70 90 Z" fill="#22c55e"/>
+                        </svg>
+                    </div>
+                    <div class="type-info">
+                        <div class="type-code">ISFP</div>
+                        <div class="type-name">探险者</div>
+                        <div class="type-desc">灵活有魅力的艺术家</div>
+                    </div>
+                </a>
+
+                <a href="types/estp.html" class="type-card explorers" data-group="explorers">
+                    <div class="type-avatar">
+                        <svg viewBox="0 0 100 100">
+                            <circle cx="50" cy="35" r="20" fill="#22c55e"/>
+                            <path d="M50 60 L30 90 L70 90 Z" fill="#22c55e"/>
+                        </svg>
+                    </div>
+                    <div class="type-info">
+                        <div class="type-code">ESTP</div>
+                        <div class="type-name">企业家</div>
+                        <div class="type-desc">精明、精力充沛的感知者</div>
+                    </div>
+                </a>
+
+                <a href="types/esfp.html" class="type-card explorers" data-group="explorers">
+                    <div class="type-avatar">
+                        <svg viewBox="0 0 100 100">
+                            <circle cx="50" cy="35" r="20" fill="#22c55e"/>
+                            <path d="M50 60 L30 90 L70 90 Z" fill="#22c55e"/>
+                        </svg>
+                    </div>
+                    <div class="type-info">
+                        <div class="type-code">ESFP</div>
+                        <div class="type-name">表演者</div>
+                        <div class="type-desc">自发的、精力充沛的表演者</div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA 区域 -->
+    <section class="cta">
+        <div class="container">
+            <h2>想知道你是哪种类型？</h2>
+            <p style="color: var(--color-white); margin-bottom: var(--spacing-xl);">只需10分钟，即可了解你的真实性格</p>
+            <a href="test.html" class="btn btn-secondary">开始测试</a>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo-dots">
+                        <span class="dot blue"></span>
+                        <span class="dot purple"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <span class="logo-text">MBTI</span>
+                </div>
+                <div class="footer-links">
+                    <a href="../index.html">首页</a>
+                    <a href="test.html">人格测试</a>
+                    <a href="about.html">关于我们</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 MBTI 人格测试. 仅供学习和娱乐用途.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/types.js"></script>
+</body>
+</html>

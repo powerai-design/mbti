@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MBTI 人格测试 - 开始测试</title>
+    <meta name="description" content="仅需10分钟，通过60道精心设计的问题，了解你的MBTI人格类型。">
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/test.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-logo">
+                <div class="logo-dots">
+                    <span class="dot blue"></span>
+                    <span class="dot purple"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                </div>
+                <span class="logo-text">MBTI</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html">首页</a></li>
+                <li><a href="types.html">人格类型</a></li>
+                <li><a href="careers.html">职业规划</a></li>
+                <li><a href="about.html">关于</a></li>
+            </ul>
+            <button class="nav-toggle">☰</button>
+        </div>
+    </nav>
+
+    <!-- 测试页面容器 -->
+    <div class="test-container">
+        <!-- 欢迎页面 -->
+        <div id="welcome-screen" class="test-screen active">
+            <div class="container">
+                <div class="test-welcome">
+                    <h1>MBTI 人格测试</h1>
+                    <div class="test-info">
+                        <div class="info-item">
+                            <div class="info-icon">⏱️</div>
+                            <div class="info-text">
+                                <div class="info-label">测试时间</div>
+                                <div class="info-value">约 10 分钟</div>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">📝</div>
+                            <div class="info-text">
+                                <div class="info-label">问题数量</div>
+                                <div class="info-value">60 道题目</div>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">🎯</div>
+                            <div class="info-text">
+                                <div class="info-label">测试维度</div>
+                                <div class="info-value">4 个维度</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="test-description">
+                        <h2>测试说明</h2>
+                        <ul>
+                            <li>请根据你的真实感受选择最符合你的选项</li>
+                            <li>没有标准答案，选择你第一直觉的答案</li>
+                            <li>测试过程中可以暂停，系统会保存你的进度</li>
+                            <li>测试结果仅供参考，仅供娱乐和学习</li>
+                        </ul>
+                    </div>
+
+                    <div class="test-dimensions">
+                        <h2>测试维度</h2>
+                        <div class="dimension-list">
+                            <div class="dimension-item">
+                                <span class="dimension-label">外向 (E) vs 内向 (I)</span>
+                                <span class="dimension-desc">你如何获得能量</span>
+                            </div>
+                            <div class="dimension-item">
+                                <span class="dimension-label">实感 (S) vs 直觉 (N)</span>
+                                <span class="dimension-desc">你如何接收信息</span>
+                            </div>
+                            <div class="dimension-item">
+                                <span class="dimension-label">思考 (T) vs 情感 (F)</span>
+                                <span class="dimension-desc">你如何做出决策</span>
+                            </div>
+                            <div class="dimension-item">
+                                <span class="dimension-label">判断 (J) vs 感知 (P)</span>
+                                <span class="dimension-desc">你如何组织生活</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button id="start-test-btn" class="btn btn-primary btn-large">开始测试</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 问题页面 -->
+        <div id="question-screen" class="test-screen">
+            <div class="container">
+                <!-- 进度条 -->
+                <div class="test-progress">
+                    <div class="progress-bar">
+                        <div id="progress-fill" class="progress-fill"></div>
+                    </div>
+                    <div class="progress-text">
+                        <span id="current-question">1</span> / <span id="total-questions">60</span>
+                    </div>
+                </div>
+
+                <!-- 问题区域 -->
+                <div class="question-area">
+                    <div id="question-content" class="question-content">
+                        <!-- 问题内容将通过 JavaScript 动态加载 -->
+                    </div>
+
+                    <!-- 选项区域 -->
+                    <div id="options-container" class="options-container">
+                        <!-- 选项将通过 JavaScript 动态加载 -->
+                    </div>
+                </div>
+
+                <!-- 导航按钮 -->
+                <div class="test-navigation">
+                    <button id="prev-btn" class="btn btn-secondary" disabled>上一题</button>
+                    <button id="next-btn" class="btn btn-primary" disabled>下一题</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 加载页面 -->
+        <div id="loading-screen" class="test-screen">
+            <div class="container">
+                <div class="test-loading">
+                    <div class="loading-spinner"></div>
+                    <h2>正在分析你的结果...</h2>
+                    <p>这可能需要几秒钟</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo-dots">
+                        <span class="dot blue"></span>
+                        <span class="dot purple"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <span class="logo-text">MBTI</span>
+                </div>
+                <div class="footer-links">
+                    <a href="../index.html">首页</a>
+                    <a href="types.html">人格类型</a>
+                    <a href="about.html">关于我们</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 MBTI 人格测试. 仅供学习和娱乐用途.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/test.js"></script>
+</body>
+</html>

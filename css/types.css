@@ -1,0 +1,207 @@
+/* ========================================
+   人格类型页面样式
+   ======================================== */
+
+/* --- 页面标题 --- */
+.page-header {
+    background: linear-gradient(135deg, #f0f9ff 0%, #f5f3ff 100%);
+    padding: var(--spacing-3xl) 0;
+    text-align: center;
+}
+
+.page-header h1 {
+    font-size: var(--font-size-4xl);
+    font-weight: 800;
+    margin-bottom: var(--spacing-md);
+    color: var(--color-primary);
+}
+
+.page-subtitle {
+    font-size: var(--font-size-lg);
+    color: var(--color-text-light);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* --- 类型筛选 --- */
+.types-filter {
+    padding: var(--spacing-xl) 0;
+    background: var(--color-white);
+    position: sticky;
+    top: 70px;
+    z-index: 10;
+    box-shadow: var(--shadow-sm);
+}
+
+.filter-buttons {
+    display: flex;
+    justify-content: center;
+    gap: var(--spacing-md);
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    padding: var(--spacing-sm) var(--spacing-lg);
+    border: 2px solid var(--color-border);
+    background: var(--color-white);
+    border-radius: var(--spacing-md);
+    cursor: pointer;
+    font-size: var(--font-size-base);
+    transition: var(--transition);
+}
+
+.filter-btn:hover {
+    border-color: var(--color-primary);
+    background: var(--color-bg-alt);
+}
+
+.filter-btn.active {
+    background: var(--color-primary);
+    border-color: var(--color-primary);
+    color: var(--color-white);
+}
+
+/* --- 类型网格 --- */
+.types-grid-section {
+    padding: var(--spacing-2xl) 0;
+}
+
+.types-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-lg);
+}
+
+.type-card {
+    background: var(--color-white);
+    border-radius: var(--spacing-lg);
+    padding: var(--spacing-lg);
+    text-decoration: none;
+    color: var(--color-text);
+    transition: var(--transition);
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.type-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+.type-avatar {
+    width: 60px;
+    height: 60px;
+    margin-bottom: var(--spacing-md);
+}
+
+.type-avatar svg {
+    width: 100%;
+    height: 100%;
+}
+
+.type-info {
+    flex: 1;
+}
+
+.type-code {
+    font-family: monospace;
+    font-size: var(--font-size-xl);
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-xs);
+}
+
+.type-name {
+    font-size: var(--font-size-lg);
+    font-weight: 600;
+    margin-bottom: var(--spacing-xs);
+}
+
+.type-desc {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-light);
+    line-height: 1.4;
+}
+
+/* --- 群体颜色 --- */
+.type-card.analysts:hover {
+    border: 2px solid var(--color-analysts);
+}
+
+.type-card.diplomats:hover {
+    border: 2px solid var(--color-diplomats);
+}
+
+.type-card.sentinels:hover {
+    border: 2px solid var(--color-sentinels);
+}
+
+.type-card.explorers:hover {
+    border: 2px solid var(--color-explorers);
+}
+
+/* --- 筛选动画 --- */
+.type-card.hidden {
+    display: none;
+}
+
+.type-card.fade-in {
+    animation: fadeIn 0.3s ease;
+}
+
+/* --- 响应式设计 --- */
+@media (max-width: 1024px) {
+    .types-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .page-header h1 {
+        font-size: var(--font-size-3xl);
+    }
+
+    .filter-buttons {
+        gap: var(--spacing-sm);
+    }
+
+    .filter-btn {
+        padding: var(--spacing-xs) var(--spacing-md);
+        font-size: var(--font-size-sm);
+    }
+
+    .types-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--spacing-md);
+    }
+
+    .type-card {
+        padding: var(--spacing-md);
+    }
+
+    .type-avatar {
+        width: 50px;
+        height: 50px;
+    }
+
+    .type-code {
+        font-size: var(--font-size-lg);
+    }
+
+    .type-name {
+        font-size: var(--font-size-base);
+    }
+
+    .type-desc {
+        font-size: var(--font-size-xs);
+    }
+}
+
+@media (max-width: 480px) {
+    .types-grid {
+        grid-template-columns: 1fr;
+    }
+}

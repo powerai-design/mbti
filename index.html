@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MBTI 人格测试 - 了解你的真实性格</title>
+    <meta name="description" content="免费的 MBTI 人格测试，10分钟了解你的性格类型。16种人格类型详细分析，助你更好地认识自己。">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-logo">
+                <div class="logo-dots">
+                    <span class="dot blue"></span>
+                    <span class="dot purple"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                </div>
+                <span class="logo-text">MBTI</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#test">人格测试</a></li>
+                <li><a href="pages/types.html">人格类型</a></li>
+                <li><a href="pages/careers.html">职业规划</a></li>
+                <li><a href="pages/about.html">关于</a></li>
+            </ul>
+            <button class="nav-toggle">☰</button>
+        </div>
+    </nav>
+
+    <!-- Hero 区域 -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>仅需10分钟，获得对你性格<br><span class="highlight">"令人惊叹的准确"</span>描述</h1>
+                <p class="hero-description">了解你的真实性格，发现你的优势与潜力，找到适合你的职业道路。</p>
+                <a href="pages/test.html" class="btn btn-primary">开始测试</a>
+            </div>
+            <div class="hero-image">
+                <svg viewBox="0 0 400 300" class="hero-illustration">
+                    <circle cx="200" cy="150" r="100" fill="rgba(99, 102, 241, 0.1)"/>
+                    <circle cx="200" cy="150" r="70" fill="rgba(139, 92, 246, 0.1)"/>
+                    <circle cx="200" cy="150" r="40" fill="rgba(234, 179, 8, 0.1)"/>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- 统计数据 -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number" id="stat-today">0</div>
+                    <div class="stat-label">今日测试</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" id="stat-total">0</div>
+                    <div class="stat-label">累计测试</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">91<span class="stat-suffix">%</span></div>
+                    <div class="stat-label">准确度</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 人格类型预览 -->
+    <section class="types-preview">
+        <div class="container">
+            <h2 class="section-title">了解 16 种人格类型</h2>
+            <p class="section-subtitle">每个人都有独特的性格组合，了解不同类型有助于更好地理解自己和他人</p>
+
+            <div class="types-grid">
+                <!-- 分析师 -->
+                <div class="type-group analysts">
+                    <h3 class="group-title">🔵 分析师</h3>
+                    <p class="group-description">富有想象力和战略性的思考者</p>
+                    <div class="type-list">
+                        <a href="pages/types/intj.html" class="type-card">
+                            <span class="type-code">INTJ</span>
+                            <span class="type-name">建筑师</span>
+                        </a>
+                        <a href="pages/types/intp.html" class="type-card">
+                            <span class="type-code">INTP</span>
+                            <span class="type-name">逻辑学家</span>
+                        </a>
+                        <a href="pages/types/entj.html" class="type-card">
+                            <span class="type-code">ENTJ</span>
+                            <span class="type-name">指挥官</span>
+                        </a>
+                        <a href="pages/types/entp.html" class="type-card">
+                            <span class="type-code">ENTP</span>
+                            <span class="type-name">辩论家</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 外交家 -->
+                <div class="type-group diplomats">
+                    <h3 class="group-title">🟣 外交家</h3>
+                    <p class="group-description">温柔而理想主义的守护者</p>
+                    <div class="type-list">
+                        <a href="pages/types/infj.html" class="type-card">
+                            <span class="type-code">INFJ</span>
+                            <span class="type-name">提倡者</span>
+                        </a>
+                        <a href="pages/types/infp.html" class="type-card">
+                            <span class="type-code">INFP</span>
+                            <span class="type-name">调停者</span>
+                        </a>
+                        <a href="pages/types/enfj.html" class="type-card">
+                            <span class="type-code">ENFJ</span>
+                            <span class="type-name">主人公</span>
+                        </a>
+                        <a href="pages/types/enfp.html" class="type-card">
+                            <span class="type-code">ENFP</span>
+                            <span class="type-name">竞选者</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 守护者 -->
+                <div class="type-group sentinels">
+                    <h3 class="group-title">🟡 守护者</h3>
+                    <p class="group-description">务实可靠的社会支柱</p>
+                    <div class="type-list">
+                        <a href="pages/types/istj.html" class="type-card">
+                            <span class="type-code">ISTJ</span>
+                            <span class="type-name">物流师</span>
+                        </a>
+                        <a href="pages/types/isfj.html" class="type-card">
+                            <span class="type-code">ISFJ</span>
+                            <span class="type-name">守卫者</span>
+                        </a>
+                        <a href="pages/types/estj.html" class="type-card">
+                            <span class="type-code">ESTJ</span>
+                            <span class="type-name">总经理</span>
+                        </a>
+                        <a href="pages/types/esfj.html" class="type-card">
+                            <span class="type-code">ESFJ</span>
+                            <span class="type-name">执政官</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 探险家 -->
+                <div class="type-group explorers">
+                    <h3 class="group-title">🟢 探险家</h3>
+                    <p class="group-description">灵活大胆的实验家</p>
+                    <div class="type-list">
+                        <a href="pages/types/istp.html" class="type-card">
+                            <span class="type-code">ISTP</span>
+                            <span class="type-name">鉴赏家</span>
+                        </a>
+                        <a href="pages/types/isfp.html" class="type-card">
+                            <span class="type-code">ISFP</span>
+                            <span class="type-name">探险者</span>
+                        </a>
+                        <a href="pages/types/estp.html" class="type-card">
+                            <span class="type-code">ESTP</span>
+                            <span class="type-name">企业家</span>
+                        </a>
+                        <a href="pages/types/esfp.html" class="type-card">
+                            <span class="type-code">ESFP</span>
+                            <span class="type-name">表演者</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 用户评价 -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">用户反馈</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-avatar">👩</div>
+                    <p class="testimonial-text">"测试结果非常准确！我终于明白为什么我总是习惯性地思考问题了。"</p>
+                    <div class="testimonial-author">— INTJ 建筑师</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-avatar">👨</div>
+                    <p class="testimonial-text">"这个测试帮助我更好地了解我的团队成员，改善了我们的沟通方式。"</p>
+                    <div class="testimonial-author">— ENFJ 主人公</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-avatar">👩</div>
+                    <p class="testimonial-text">"职业建议部分对我帮助很大，我终于找到了适合自己的工作方向。"</p>
+                    <div class="testimonial-author">— INFP 调停者</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA 区域 -->
+    <section class="cta">
+        <div class="container">
+            <h2>好奇你的结果会是什么？</h2>
+            <a href="pages/test.html" class="btn btn-secondary">开始测试</a>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo-dots">
+                        <span class="dot blue"></span>
+                        <span class="dot purple"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <span class="logo-text">MBTI</span>
+                </div>
+                <div class="footer-links">
+                    <a href="pages/test.html">人格测试</a>
+                    <a href="pages/types.html">人格类型</a>
+                    <a href="pages/about.html">关于我们</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 MBTI 人格测试. 仅供学习和娱乐用途.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

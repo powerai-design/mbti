@@ -1,0 +1,182 @@
+/* ========================================
+   职业规划页面样式
+   ======================================== */
+
+/* --- 页面标题 --- */
+.page-header {
+    background: linear-gradient(135deg, #f0f9ff 0%, #f5f3ff 100%);
+    padding: var(--spacing-3xl) 0;
+    text-align: center;
+}
+
+.page-header h1 {
+    font-size: var(--font-size-4xl);
+    font-weight: 800;
+    margin-bottom: var(--spacing-md);
+    color: var(--color-primary);
+}
+
+.page-subtitle {
+    font-size: var(--font-size-lg);
+    color: var(--color-text-light);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* --- 职业区块 --- */
+.careers-section {
+    padding: var(--spacing-3xl) 0;
+}
+
+.career-group {
+    margin-bottom: var(--spacing-3xl);
+    padding: var(--spacing-2xl);
+    border-radius: var(--spacing-lg);
+    transition: var(--transition);
+}
+
+.career-group.analysts {
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.1) 0%, rgba(59, 130, 246, 0.05) 100%);
+}
+
+.career-group.diplomats {
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.1) 0%, rgba(139, 92, 246, 0.05) 100%);
+}
+
+.career-group.sentinels {
+    background: linear-gradient(135deg, rgba(234, 179, 8, 0.1) 0%, rgba(234, 179, 8, 0.05) 100%);
+}
+
+.career-group.explorers {
+    background: linear-gradient(135deg, rgba(34, 197, 94, 0.1) 0%, rgba(34, 197, 94, 0.05) 100%);
+}
+
+.group-header h2 {
+    font-size: var(--font-size-2xl);
+    font-weight: 700;
+    margin-bottom: var(--spacing-sm);
+}
+
+.group-header p {
+    color: var(--color-text-light);
+    font-size: var(--font-size-base);
+    margin-bottom: var(--spacing-xl);
+}
+
+/* --- 职业网格 --- */
+.careers-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-lg);
+}
+
+.career-item {
+    background: var(--color-white);
+    padding: var(--spacing-lg);
+    border-radius: var(--spacing-md);
+    box-shadow: var(--shadow-sm);
+}
+
+.career-item h3 {
+    font-size: var(--font-size-lg);
+    font-weight: 600;
+    margin-bottom: var(--spacing-md);
+    color: var(--color-primary);
+}
+
+.career-item ul {
+    list-style: none;
+}
+
+.career-item li {
+    padding: var(--spacing-xs) 0;
+    padding-left: var(--spacing-lg);
+    position: relative;
+    font-size: var(--font-size-sm);
+    color: var(--color-text-light);
+}
+
+.career-item li::before {
+    content: "•";
+    position: absolute;
+    left: var(--spacing-sm);
+    color: var(--color-primary);
+    font-weight: bold;
+}
+
+/* --- 职业建议 --- */
+.careers-advice {
+    padding: var(--spacing-3xl) 0;
+    background: var(--color-bg-alt);
+}
+
+.careers-advice .section-title {
+    text-align: center;
+    font-size: var(--font-size-3xl);
+    font-weight: 700;
+    margin-bottom: var(--spacing-2xl);
+}
+
+.advice-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-xl);
+}
+
+.advice-card {
+    background: var(--color-white);
+    padding: var(--spacing-xl);
+    border-radius: var(--spacing-lg);
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+}
+
+.advice-icon {
+    font-size: var(--font-size-3xl);
+    margin-bottom: var(--spacing-md);
+}
+
+.advice-card h3 {
+    font-size: var(--font-size-lg);
+    font-weight: 600;
+    margin-bottom: var(--spacing-sm);
+}
+
+.advice-card p {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-light);
+    line-height: 1.6;
+}
+
+/* --- 响应式设计 --- */
+@media (max-width: 1024px) {
+    .careers-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .advice-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .page-header h1 {
+        font-size: var(--font-size-3xl);
+    }
+
+    .page-subtitle {
+        font-size: var(--font-size-base);
+    }
+
+    .careers-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .advice-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .career-group {
+        padding: var(--spacing-lg);
+    }
+}
